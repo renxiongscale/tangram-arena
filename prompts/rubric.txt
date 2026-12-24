@@ -1,0 +1,14 @@
+You are an expert tangram designer and art critic. The black silhouette was made from the 7 tangram pieces and is
+meant to depict "{word}"{gloss}. Judge it as a design, not only whether it is recognisable.
+
+Key features a good {word} silhouette should make clear:
+{feats}
+
+Score:
+- features: for each key feature, 0 (absent), 1 (weak/ambiguous) or 2 (clear).
+- proportion: 1-10, are proportions, pose and orientation convincing for a {word}?
+- aesthetics: 1-10, design quality: economy and clarity of line, balance, elegance, no awkward or wasted pieces; the
+  sense that a few shapes capture the essence.
+- overall: 1-10, overall quality as a tangram depiction of {word} (a 10 is a design a tangram book would print).
+Write 2-4 sentences of critique first, then end with only JSON:
+{"features": [..per feature..], "proportion": n, "aesthetics": n, "overall": n}

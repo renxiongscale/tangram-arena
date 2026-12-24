@@ -1,0 +1,4 @@
+A tangram designer must depict "{word}"{gloss} as a single black silhouette made of the 7 tangram pieces.
+List the 3 to 5 visual features that a viewer most relies on to recognise a {word} in silhouette and that a good
+design must make clear (shape cues, parts, proportions, pose). Be specific to {word}, not generic. Order by importance.
+Return only JSON: {"features": ["...", "..."]}
