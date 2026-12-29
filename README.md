@@ -4,7 +4,8 @@ Tangram Arena tests open-ended visual design under hard constraints. An agent ge
 *grim reaper* or *the Great Wave off Kanagawa*, and must arrange the seven tangram pieces into an upright silhouette
 that a viewer recognises. A program checks the rules exactly. Vision judges score the design of legal answers only.
 
-- Paper: *Tangram Arena: Evaluating Open-Ended Visual Design Under Hard Constraints* (arXiv link to come)
+- Paper: [*Tangram Arena: Evaluating Constrained Visual Design via an Ancient Chinese Children's Puzzle*](https://arxiv.org/abs/2612.42529)
+- Website: https://tangram-arena.vercel.app (leaderboard, all 300 tasks, agent replays)
 - Tasks: the 300 core tasks on Hugging Face (`ScaleAI/tangram-arena`), as [Harbor](https://github.com/laude-institute/harbor) tasks
 
 This repository holds the verifier, the renderer, the judge prompts and the scripts that turn agent runs into the
@@ -64,11 +65,14 @@ eval/      collect.py, judge.py, aggregate.py, llm.py (minimal OpenAI-compatible
 ## Citation
 
 ```bibtex
-@article{wang2026tangramarena,
-  title   = {Tangram Arena: Evaluating Open-Ended Visual Design Under Hard Constraints},
-  author  = {Wang, Renxiong and Fan, Jingxuan and Guo, Xingang and Yang, Minglai and Zhao, Tong},
-  year    = {2026},
-  note    = {Scale AI}
+@misc{wang2026tangramarena,
+  title         = {Tangram Arena: Evaluating Constrained Visual Design via an Ancient Chinese Children's Puzzle},
+  author        = {Wang, Renxiong and Fan, Jingxuan and Guo, Xingang and Yang, Minglai and Xue, Yuan (Emily) and Zhao, Tong},
+  year          = {2026},
+  eprint        = {2612.42529},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2612.42529}
 }
 ```
 
